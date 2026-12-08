@@ -1,5 +1,5 @@
 
-<a href="https://komarev.com/ghpvc/?username=mkk-karthi">
+<a href="https://github.com/mkk-karthi">
   <img align="right" src="https://komarev.com/ghpvc/?username=mkk-karthi&label=Visitors&color=0e75b6&style=flat" alt="Profile visitor" />
 </a>
 
@@ -30,33 +30,33 @@ I specialize in developing end-to-end applications using React.js, Next.js, Type
 
 ### Frontend
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6.svg?style=for-the-badge\&logo=css\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge\&logo=javascript\&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge\&logo=typescript\&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A.svg?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000.svg?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC.svg?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white)](https://github.com/mkk-karthi)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6.svg?style=for-the-badge\&logo=css\&logoColor=white)](https://github.com/mkk-karthi)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge\&logo=javascript\&logoColor=black)](https://github.com/mkk-karthi)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge\&logo=typescript\&logoColor=white)](https://github.com/mkk-karthi)
+[![React](https://img.shields.io/badge/React-20232A.svg?style=for-the-badge\&logo=react\&logoColor=61DAFB)](https://github.com/mkk-karthi)
+[![Next.js](https://img.shields.io/badge/Next.js-000000.svg?style=for-the-badge\&logo=nextdotjs\&logoColor=white)](https://github.com/mkk-karthi)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC.svg?style=for-the-badge\&logo=tailwind-css\&logoColor=white)](https://github.com/mkk-karthi)
 
 ### Backend
 
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) 
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express)
-![Python](https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white) 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) 
+[![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://github.com/mkk-karthi) 
+[![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express)](https://github.com/mkk-karthi)
+[![Python](https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white)](https://github.com/mkk-karthi) 
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://github.com/mkk-karthi) 
 
 ### Databases
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D.svg?style=for-the-badge\&logo=redis\&logoColor=white)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql&logoColor=white)](https://github.com/mkk-karthi)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql&logoColor=white)](https://github.com/mkk-karthi)
+[![Redis](https://img.shields.io/badge/Redis-DC382D.svg?style=for-the-badge\&logo=redis\&logoColor=white)](https://github.com/mkk-karthi)
 
 ### AI & Integrations
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991.svg?style=for-the-badge\&logo=openai\&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2.svg?style=for-the-badge\&logo=googlegemini\&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF.svg?style=for-the-badge\&logo=stripe\&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C.svg?style=for-the-badge\&logo=shopify\&logoColor=white)
+[![OpenAI](https://img.shields.io/badge/OpenAI-412991.svg?style=for-the-badge\&logo=openai\&logoColor=white)](https://github.com/mkk-karthi)
+[![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2.svg?style=for-the-badge\&logo=googlegemini\&logoColor=white)](https://github.com/mkk-karthi)
+[![Stripe](https://img.shields.io/badge/Stripe-635BFF.svg?style=for-the-badge\&logo=stripe\&logoColor=white)](https://github.com/mkk-karthi)
+[![Shopify](https://img.shields.io/badge/Shopify-7AB55C.svg?style=for-the-badge\&logo=shopify\&logoColor=white)](https://github.com/mkk-karthi)
 
 ### Tools & Practices
 
