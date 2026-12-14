@@ -1,17 +1,34 @@
-
 <a href="https://github.com/mkk-karthi">
   <img align="right" src="https://komarev.com/ghpvc/?username=mkk-karthi&label=Visitors&color=0e75b6&style=flat" alt="Profile visitor" />
 </a>
+<div align="center">
 
 # Hi there 👋, I'm Karthikeyan M
 
-### Senior Full Stack Developer | React.js | TypeScript | Node.js | PostgreSQL
+### Senior Full Stack Developer
+
+<br/>
+
+📍 Chennai, India &nbsp; | &nbsp; 💻 5+ Years Experience &nbsp; | &nbsp; 🚀 Always Building
+
+React.js &nbsp; | &nbsp; TypeScript &nbsp; | &nbsp; Node.js &nbsp; | &nbsp; PostgreSQL
+
+<br /><br />
+
+<a href="https://www.linkedin.com/in/mkk-karthi">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/mkk-karthi">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
 ## 🚀 About Me
 
-Senior Full Stack Developer with 4+ years of experience building scalable web applications, AI-powered platforms, B2B SaaS products, e-commerce systems, job portals, and transport booking applications.
+Senior Full Stack Developer with 5+ years of experience building scalable web applications, AI-powered platforms, B2B SaaS products, e-commerce systems, job portals, and transport booking applications.
 
 I specialize in developing end-to-end applications using React.js, Next.js, TypeScript, Node.js, Express.js, and PostgreSQL. I have hands-on experience integrating payment gateways, third-party APIs, AI models, and automated workflows.
 
@@ -21,7 +38,6 @@ I specialize in developing end-to-end applications using React.js, Next.js, Type
 * 💻 Interested in scalable architectures, REST APIs, and backend optimization
 * 🚀 Published an Express.js CLI scaffolding tool on npm
 * 🎮 Built a React gaming platform featuring 10+ games
-* 📍 Chennai, Tamil Nadu, India
 * ⚡ Passionate about clean code, problem-solving, and continuous learning
 
 ---
@@ -30,38 +46,33 @@ I specialize in developing end-to-end applications using React.js, Next.js, Type
 
 ### Frontend
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white)](https://github.com/mkk-karthi)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6.svg?style=for-the-badge\&logo=css\&logoColor=white)](https://github.com/mkk-karthi)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge\&logo=javascript\&logoColor=black)](https://github.com/mkk-karthi)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge\&logo=typescript\&logoColor=white)](https://github.com/mkk-karthi)
-[![React](https://img.shields.io/badge/React-20232A.svg?style=for-the-badge\&logo=react\&logoColor=61DAFB)](https://github.com/mkk-karthi)
-[![Next.js](https://img.shields.io/badge/Next.js-000000.svg?style=for-the-badge\&logo=nextdotjs\&logoColor=white)](https://github.com/mkk-karthi)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC.svg?style=for-the-badge\&logo=tailwind-css\&logoColor=white)](https://github.com/mkk-karthi)
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind,sass" />
+</p>
 
 ### Backend
 
-[![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://github.com/mkk-karthi) 
-[![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express)](https://github.com/mkk-karthi)
-[![Python](https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white)](https://github.com/mkk-karthi) 
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://github.com/mkk-karthi) 
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,php" />
+</p>
 
 ### Databases
 
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql&logoColor=white)](https://github.com/mkk-karthi)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql&logoColor=white)](https://github.com/mkk-karthi)
-[![Redis](https://img.shields.io/badge/Redis-DC382D.svg?style=for-the-badge\&logo=redis\&logoColor=white)](https://github.com/mkk-karthi)
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis" />
+</p>
+
+### Tools & Development Environment
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,aws" />
+</p>
 
 ### AI & Integrations
 
-[![OpenAI](https://img.shields.io/badge/OpenAI-412991.svg?style=for-the-badge\&logo=openai\&logoColor=white)](https://github.com/mkk-karthi)
-[![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2.svg?style=for-the-badge\&logo=googlegemini\&logoColor=white)](https://github.com/mkk-karthi)
-[![Stripe](https://img.shields.io/badge/Stripe-635BFF.svg?style=for-the-badge\&logo=stripe\&logoColor=white)](https://github.com/mkk-karthi)
-[![Shopify](https://img.shields.io/badge/Shopify-7AB55C.svg?style=for-the-badge\&logo=shopify\&logoColor=white)](https://github.com/mkk-karthi)
-
-### Tools & Practices
-
-* Git & GitHub
-* Docker & AWS
+* OpenAI & Google Gemini
+* Stripe & Shopify
 * Claude Code, GitHub Copilot & Antigravity
 * REST API Design
 * MVC Architecture
@@ -85,17 +96,18 @@ Experienced in building online driving course platforms, transport booking syste
 
 ## 📈 GitHub Stats
 
-<p align="center">
+<div align="center">
   <a href="https://github.com/mkk-karthi">
-    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=mkk-karthi&show_icons=true&theme=tokyonight" />
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=mkk-karthi&show_icons=true&theme=tokyonight&hide_border=true" />
   </a>
   <a href="https://github.com/mkk-karthi">
-    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mkk-karthi&theme=tokyonight" alt="Al Karthi's GitHub Contribution"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=mkk-karthi&layout=compact&theme=tokyonight&hide_border=true" />
   </a>
+  <br />
   <a href="https://github.com/mkk-karthi">
-    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=mkk-karthi&layout=compact&theme=tokyonight" />
+    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mkk-karthi&theme=tokyonight&hide_border=true" alt="Al Karthi's GitHub Contribution"/>
   </a>
-</p>
+</div>
 
 ---
 
@@ -103,7 +115,7 @@ Experienced in building online driving course platforms, transport booking syste
 
 <p align="center">
   <a href="https://github.com/mkk-karthi">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=mkk-karthi&theme=tokyonight" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=mkk-karthi&theme=tokyonight&hide_border=true" />
   </a>
 </p>
 
